@@ -2,7 +2,7 @@
 
 CS & Engineering student at MIT, Anna University. I build AI systems and full-stack web apps, mostly working with Python, TypeScript, React, and FastAPI.
 
-[Portfolio](https://praveen95-cs.github.io/MY-WEBPAGE-/) · [LinkedIn](https://www.linkedin.com/in/praveen-sathish/) · [LeetCode](https://leetcode.com/u/praveensumathi12/) · [Email](mailto:praveensumathi12@gmail.com)
+[Portfolio](https://praveen95-cs.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/praveen-sathish/) · [LeetCode](https://leetcode.com/u/praveensumathi12/) · [Email](mailto:praveensumathi12@gmail.com)
 
 ---
 
